@@ -119,4 +119,3 @@ The next state for a file after the staged state is the committed state. `git co
 ```bash
 git commit -m "docs(readme): update instructions"
 ```
-
