@@ -70,8 +70,16 @@ Working Directory → Staging Area → Repository
 (Modified) → (Staged) → (Committed)
 ```
 
-## Adding Files
-After initialization, in order for the git to track the files, the `add` command is used.
+- Untracked: New file, Git does not know about it yet.
+
+- Working Directory (Modified): Tracked file changed, but not staged.
+
+- Stagin Area (Staged): Changes prepared for next commit
+
+- Repository (Committed): Safely stored in repository history
+
+## Adding Files (Staging)
+After initialization, in order for the git to track the files, the `add` command is used. It starts tracking the files and stages them.
 ```bash
 # Adding all of the files in the working directory
 git add .
@@ -82,4 +90,32 @@ git add specific_file
 The files are in the staging area and their state can be observed.
 ```bash
 git status
+```
+
+## Removing Files
+File can be deleted permanently using the `git rm` command.
+```bash
+# Force removal
+git rm -f specific_file
+```
+
+## Restore Files
+If a tracked file is removed, it can be restored by git. Note that it does not work with forced removals.
+```bash
+# Create a sample file
+touch README.md
+
+# Adding a file in the working directory
+git add README.md
+
+# Remove the file
+rm README.md
+
+git restore README.md
+```
+
+## Commit
+The next state for a file after the staged state is the committed state. `git commit` moves changes from Staging Area to the Repository. The `-m` option (flag) refers to the commit message.
+```bash
+git commit -m "docs(readme): update instructions"
 ```
