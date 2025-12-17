@@ -115,7 +115,14 @@ git restore README.md
 ```
 
 ## Commit
-The next state for a file after the staged state is the committed state. `git commit` moves changes from Staging Area to the Repository. The `-m` option (flag) refers to the commit message.
+The next state for a file after the staged state is the committed state. `git commit` moves changes from Staging Area to the Repository. The `-m` option (flag) refers to the commit message and `-a` automatically stages all modified tracked files.
 ```bash
+# Option 1
+git add .
 git commit -m "docs(readme): update instructions"
+
+# Option 2
+git commit -a -m "docs(readme): update instructions"
+# OR
+git commit -am "docs(readme): update instructions"
 ```
