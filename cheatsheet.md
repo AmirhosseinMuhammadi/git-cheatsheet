@@ -97,6 +97,11 @@ File can be deleted permanently using the `git rm` command.
 ```bash
 # Force removal
 git rm -f specific_file
+git rm -f -r specific_folder/
+
+# Remove tracked files/folders
+git rm --cached specific_file
+git rm --cached -r specific_folder/
 ```
 
 ## Restore Files
@@ -126,3 +131,5 @@ git commit -a -m "docs(readme): update instructions"
 # OR
 git commit -am "docs(readme): update instructions"
 ```
+
+## Push to Github
