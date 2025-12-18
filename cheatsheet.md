@@ -133,3 +133,14 @@ git commit -am "docs(readme): update instructions"
 ```
 
 ## Push to Github
+The commited files can be pushed to a Github repository using the following commands.
+```bash
+# Connect the local repo with the remote repo on Github.
+git remote add origin https://github.com/AmirhosseinMuhammadi/git-cheatsheet
+
+# Move to the main branch
+git branch -M main
+
+# Push to the Github repo
+git push -u origin main
+```
